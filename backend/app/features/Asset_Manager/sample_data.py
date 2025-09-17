@@ -1,0 +1,1 @@
+# This file has been removed as sample data is not needed

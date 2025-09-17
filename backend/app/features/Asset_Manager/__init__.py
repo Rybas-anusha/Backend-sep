@@ -1,0 +1,1 @@
+# Asset Manager module for handling regions, sites, and asset assignments
